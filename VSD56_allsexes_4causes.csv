@@ -1,0 +1,817 @@
+STATISTIC,Statistic Label,TLIST(A1),Year,C02199V02655,Sex,C04676V05464,Cause of Death,UNIT,VALUE
+VSD56C01,Deaths,1922,1922,-,All sexes,10,Tuberculosis deaths,Number,4614
+VSD56C01,Deaths,1922,1922,-,All sexes,20,Heart disease deaths,Number,4609
+VSD56C01,Deaths,1922,1922,-,All sexes,30,Cancer deaths,Number,2523
+VSD56C01,Deaths,1922,1922,-,All sexes,-,All causes of death,Number,44547
+VSD56C01,Deaths,1923,1923,-,All sexes,10,Tuberculosis deaths,Number,4468
+VSD56C01,Deaths,1923,1923,-,All sexes,20,Heart disease deaths,Number,4643
+VSD56C01,Deaths,1923,1923,-,All sexes,30,Cancer deaths,Number,2730
+VSD56C01,Deaths,1923,1923,-,All sexes,-,All causes of death,Number,42217
+VSD56C01,Deaths,1924,1924,-,All sexes,10,Tuberculosis deaths,Number,4582
+VSD56C01,Deaths,1924,1924,-,All sexes,20,Heart disease deaths,Number,4792
+VSD56C01,Deaths,1924,1924,-,All sexes,30,Cancer deaths,Number,2903
+VSD56C01,Deaths,1924,1924,-,All sexes,-,All causes of death,Number,45180
+VSD56C01,Deaths,1925,1925,-,All sexes,10,Tuberculosis deaths,Number,4673
+VSD56C01,Deaths,1925,1925,-,All sexes,20,Heart disease deaths,Number,4965
+VSD56C01,Deaths,1925,1925,-,All sexes,30,Cancer deaths,Number,2801
+VSD56C01,Deaths,1925,1925,-,All sexes,-,All causes of death,Number,43650
+VSD56C01,Deaths,1926,1926,-,All sexes,10,Tuberculosis deaths,Number,4362
+VSD56C01,Deaths,1926,1926,-,All sexes,20,Heart disease deaths,Number,4656
+VSD56C01,Deaths,1926,1926,-,All sexes,30,Cancer deaths,Number,3021
+VSD56C01,Deaths,1926,1926,-,All sexes,-,All causes of death,Number,41740
+VSD56C01,Deaths,1927,1927,-,All sexes,10,Tuberculosis deaths,Number,4301
+VSD56C01,Deaths,1927,1927,-,All sexes,20,Heart disease deaths,Number,5031
+VSD56C01,Deaths,1927,1927,-,All sexes,30,Cancer deaths,Number,3113
+VSD56C01,Deaths,1927,1927,-,All sexes,-,All causes of death,Number,43677
+VSD56C01,Deaths,1928,1928,-,All sexes,10,Tuberculosis deaths,Number,4047
+VSD56C01,Deaths,1928,1928,-,All sexes,20,Heart disease deaths,Number,5117
+VSD56C01,Deaths,1928,1928,-,All sexes,30,Cancer deaths,Number,3190
+VSD56C01,Deaths,1928,1928,-,All sexes,-,All causes of death,Number,41792
+VSD56C01,Deaths,1929,1929,-,All sexes,10,Tuberculosis deaths,Number,3875
+VSD56C01,Deaths,1929,1929,-,All sexes,20,Heart disease deaths,Number,5616
+VSD56C01,Deaths,1929,1929,-,All sexes,30,Cancer deaths,Number,3116
+VSD56C01,Deaths,1929,1929,-,All sexes,-,All causes of death,Number,42991
+VSD56C01,Deaths,1930,1930,-,All sexes,10,Tuberculosis deaths,Number,3825
+VSD56C01,Deaths,1930,1930,-,All sexes,20,Heart disease deaths,Number,5958
+VSD56C01,Deaths,1930,1930,-,All sexes,30,Cancer deaths,Number,3329
+VSD56C01,Deaths,1930,1930,-,All sexes,-,All causes of death,Number,41702
+VSD56C01,Deaths,1931,1931,-,All sexes,10,Tuberculosis deaths,Number,3902
+VSD56C01,Deaths,1931,1931,-,All sexes,20,Heart disease deaths,Number,6024
+VSD56C01,Deaths,1931,1931,-,All sexes,30,Cancer deaths,Number,3294
+VSD56C01,Deaths,1931,1931,-,All sexes,-,All causes of death,Number,42947
+VSD56C01,Deaths,1932,1932,-,All sexes,10,Tuberculosis deaths,Number,3676
+VSD56C01,Deaths,1932,1932,-,All sexes,20,Heart disease deaths,Number,6136
+VSD56C01,Deaths,1932,1932,-,All sexes,30,Cancer deaths,Number,3312
+VSD56C01,Deaths,1932,1932,-,All sexes,-,All causes of death,Number,42984
+VSD56C01,Deaths,1933,1933,-,All sexes,10,Tuberculosis deaths,Number,3510
+VSD56C01,Deaths,1933,1933,-,All sexes,20,Heart disease deaths,Number,6233
+VSD56C01,Deaths,1933,1933,-,All sexes,30,Cancer deaths,Number,3266
+VSD56C01,Deaths,1933,1933,-,All sexes,-,All causes of death,Number,40539
+VSD56C01,Deaths,1934,1934,-,All sexes,10,Tuberculosis deaths,Number,3514
+VSD56C01,Deaths,1934,1934,-,All sexes,20,Heart disease deaths,Number,6585
+VSD56C01,Deaths,1934,1934,-,All sexes,30,Cancer deaths,Number,3405
+VSD56C01,Deaths,1934,1934,-,All sexes,-,All causes of death,Number,39083
+VSD56C01,Deaths,1935,1935,-,All sexes,10,Tuberculosis deaths,Number,3770
+VSD56C01,Deaths,1935,1935,-,All sexes,20,Heart disease deaths,Number,7026
+VSD56C01,Deaths,1935,1935,-,All sexes,30,Cancer deaths,Number,3523
+VSD56C01,Deaths,1935,1935,-,All sexes,-,All causes of death,Number,41543
+VSD56C01,Deaths,1936,1936,-,All sexes,10,Tuberculosis deaths,Number,3480
+VSD56C01,Deaths,1936,1936,-,All sexes,20,Heart disease deaths,Number,7626
+VSD56C01,Deaths,1936,1936,-,All sexes,30,Cancer deaths,Number,3573
+VSD56C01,Deaths,1936,1936,-,All sexes,-,All causes of death,Number,42586
+VSD56C01,Deaths,1937,1937,-,All sexes,10,Tuberculosis deaths,Number,3639
+VSD56C01,Deaths,1937,1937,-,All sexes,20,Heart disease deaths,Number,7875
+VSD56C01,Deaths,1937,1937,-,All sexes,30,Cancer deaths,Number,3708
+VSD56C01,Deaths,1937,1937,-,All sexes,-,All causes of death,Number,45086
+VSD56C01,Deaths,1938,1938,-,All sexes,10,Tuberculosis deaths,Number,3216
+VSD56C01,Deaths,1938,1938,-,All sexes,20,Heart disease deaths,Number,7786
+VSD56C01,Deaths,1938,1938,-,All sexes,30,Cancer deaths,Number,3703
+VSD56C01,Deaths,1938,1938,-,All sexes,-,All causes of death,Number,40041
+VSD56C01,Deaths,1939,1939,-,All sexes,10,Tuberculosis deaths,Number,3304
+VSD56C01,Deaths,1939,1939,-,All sexes,20,Heart disease deaths,Number,8533
+VSD56C01,Deaths,1939,1939,-,All sexes,30,Cancer deaths,Number,3738
+VSD56C01,Deaths,1939,1939,-,All sexes,-,All causes of death,Number,41717
+VSD56C01,Deaths,1940,1940,-,All sexes,10,Tuberculosis deaths,Number,3685
+VSD56C01,Deaths,1940,1940,-,All sexes,20,Heart disease deaths,Number,8908
+VSD56C01,Deaths,1940,1940,-,All sexes,30,Cancer deaths,Number,3773
+VSD56C01,Deaths,1940,1940,-,All sexes,-,All causes of death,Number,41885
+VSD56C01,Deaths,1941,1941,-,All sexes,10,Tuberculosis deaths,Number,3711
+VSD56C01,Deaths,1941,1941,-,All sexes,20,Heart disease deaths,Number,9338
+VSD56C01,Deaths,1941,1941,-,All sexes,30,Cancer deaths,Number,3790
+VSD56C01,Deaths,1941,1941,-,All sexes,-,All causes of death,Number,43797
+VSD56C01,Deaths,1942,1942,-,All sexes,10,Tuberculosis deaths,Number,4347
+VSD56C01,Deaths,1942,1942,-,All sexes,20,Heart disease deaths,Number,8550
+VSD56C01,Deaths,1942,1942,-,All sexes,30,Cancer deaths,Number,4055
+VSD56C01,Deaths,1942,1942,-,All sexes,-,All causes of death,Number,41640
+VSD56C01,Deaths,1943,1943,-,All sexes,10,Tuberculosis deaths,Number,4306
+VSD56C01,Deaths,1943,1943,-,All sexes,20,Heart disease deaths,Number,9264
+VSD56C01,Deaths,1943,1943,-,All sexes,30,Cancer deaths,Number,4043
+VSD56C01,Deaths,1943,1943,-,All sexes,-,All causes of death,Number,43494
+VSD56C01,Deaths,1944,1944,-,All sexes,10,Tuberculosis deaths,Number,3839
+VSD56C01,Deaths,1944,1944,-,All sexes,20,Heart disease deaths,Number,10111
+VSD56C01,Deaths,1944,1944,-,All sexes,30,Cancer deaths,Number,4176
+VSD56C01,Deaths,1944,1944,-,All sexes,-,All causes of death,Number,45128
+VSD56C01,Deaths,1945,1945,-,All sexes,10,Tuberculosis deaths,Number,3694
+VSD56C01,Deaths,1945,1945,-,All sexes,20,Heart disease deaths,Number,10139
+VSD56C01,Deaths,1945,1945,-,All sexes,30,Cancer deaths,Number,3954
+VSD56C01,Deaths,1945,1945,-,All sexes,-,All causes of death,Number,42762
+VSD56C01,Deaths,1946,1946,-,All sexes,10,Tuberculosis deaths,Number,3390
+VSD56C01,Deaths,1946,1946,-,All sexes,20,Heart disease deaths,Number,10120
+VSD56C01,Deaths,1946,1946,-,All sexes,30,Cancer deaths,Number,4024
+VSD56C01,Deaths,1946,1946,-,All sexes,-,All causes of death,Number,41457
+VSD56C01,Deaths,1947,1947,-,All sexes,10,Tuberculosis deaths,Number,3700
+VSD56C01,Deaths,1947,1947,-,All sexes,20,Heart disease deaths,Number,11118
+VSD56C01,Deaths,1947,1947,-,All sexes,30,Cancer deaths,Number,3962
+VSD56C01,Deaths,1947,1947,-,All sexes,-,All causes of death,Number,44061
+VSD56C01,Deaths,1948,1948,-,All sexes,10,Tuberculosis deaths,Number,3103
+VSD56C01,Deaths,1948,1948,-,All sexes,20,Heart disease deaths,Number,9564
+VSD56C01,Deaths,1948,1948,-,All sexes,30,Cancer deaths,Number,4074
+VSD56C01,Deaths,1948,1948,-,All sexes,-,All causes of death,Number,36357
+VSD56C01,Deaths,1949,1949,-,All sexes,10,Tuberculosis deaths,Number,2712
+VSD56C01,Deaths,1949,1949,-,All sexes,20,Heart disease deaths,Number,10016
+VSD56C01,Deaths,1949,1949,-,All sexes,30,Cancer deaths,Number,4161
+VSD56C01,Deaths,1949,1949,-,All sexes,-,All causes of death,Number,38062
+VSD56C01,Deaths,1950,1950,-,All sexes,10,Tuberculosis deaths,Number,2380
+VSD56C01,Deaths,1950,1950,-,All sexes,20,Heart disease deaths,Number,10463
+VSD56C01,Deaths,1950,1950,-,All sexes,30,Cancer deaths,Number,4213
+VSD56C01,Deaths,1950,1950,-,All sexes,-,All causes of death,Number,37741
+VSD56C01,Deaths,1951,1951,-,All sexes,10,Tuberculosis deaths,Number,2162
+VSD56C01,Deaths,1951,1951,-,All sexes,20,Heart disease deaths,Number,11117
+VSD56C01,Deaths,1951,1951,-,All sexes,30,Cancer deaths,Number,4424
+VSD56C01,Deaths,1951,1951,-,All sexes,-,All causes of death,Number,42382
+VSD56C01,Deaths,1952,1952,-,All sexes,10,Tuberculosis deaths,Number,1579
+VSD56C01,Deaths,1952,1952,-,All sexes,20,Heart disease deaths,Number,9977
+VSD56C01,Deaths,1952,1952,-,All sexes,30,Cancer deaths,Number,4357
+VSD56C01,Deaths,1952,1952,-,All sexes,-,All causes of death,Number,35105
+VSD56C01,Deaths,1953,1953,-,All sexes,10,Tuberculosis deaths,Number,1187
+VSD56C01,Deaths,1953,1953,-,All sexes,20,Heart disease deaths,Number,9648
+VSD56C01,Deaths,1953,1953,-,All sexes,30,Cancer deaths,Number,4477
+VSD56C01,Deaths,1953,1953,-,All sexes,-,All causes of death,Number,34591
+VSD56C01,Deaths,1954,1954,-,All sexes,10,Tuberculosis deaths,Number,1005
+VSD56C01,Deaths,1954,1954,-,All sexes,20,Heart disease deaths,Number,10630
+VSD56C01,Deaths,1954,1954,-,All sexes,30,Cancer deaths,Number,4594
+VSD56C01,Deaths,1954,1954,-,All sexes,-,All causes of death,Number,35535
+VSD56C01,Deaths,1955,1955,-,All sexes,10,Tuberculosis deaths,Number,889
+VSD56C01,Deaths,1955,1955,-,All sexes,20,Heart disease deaths,Number,11219
+VSD56C01,Deaths,1955,1955,-,All sexes,30,Cancer deaths,Number,4533
+VSD56C01,Deaths,1955,1955,-,All sexes,-,All causes of death,Number,36761
+VSD56C01,Deaths,1956,1956,-,All sexes,10,Tuberculosis deaths,Number,689
+VSD56C01,Deaths,1956,1956,-,All sexes,20,Heart disease deaths,Number,10212
+VSD56C01,Deaths,1956,1956,-,All sexes,30,Cancer deaths,Number,4570
+VSD56C01,Deaths,1956,1956,-,All sexes,-,All causes of death,Number,33910
+VSD56C01,Deaths,1957,1957,-,All sexes,10,Tuberculosis deaths,Number,696
+VSD56C01,Deaths,1957,1957,-,All sexes,20,Heart disease deaths,Number,10308
+VSD56C01,Deaths,1957,1957,-,All sexes,30,Cancer deaths,Number,4819
+VSD56C01,Deaths,1957,1957,-,All sexes,-,All causes of death,Number,34311
+VSD56C01,Deaths,1958,1958,-,All sexes,10,Tuberculosis deaths,Number,581
+VSD56C01,Deaths,1958,1958,-,All sexes,20,Heart disease deaths,Number,10984
+VSD56C01,Deaths,1958,1958,-,All sexes,30,Cancer deaths,Number,4682
+VSD56C01,Deaths,1958,1958,-,All sexes,-,All causes of death,Number,34248
+VSD56C01,Deaths,1959,1959,-,All sexes,10,Tuberculosis deaths,Number,517
+VSD56C01,Deaths,1959,1959,-,All sexes,20,Heart disease deaths,Number,10830
+VSD56C01,Deaths,1959,1959,-,All sexes,30,Cancer deaths,Number,4777
+VSD56C01,Deaths,1959,1959,-,All sexes,-,All causes of death,Number,34243
+VSD56C01,Deaths,1960,1960,-,All sexes,10,Tuberculosis deaths,Number,468
+VSD56C01,Deaths,1960,1960,-,All sexes,20,Heart disease deaths,Number,10633
+VSD56C01,Deaths,1960,1960,-,All sexes,30,Cancer deaths,Number,4761
+VSD56C01,Deaths,1960,1960,-,All sexes,-,All causes of death,Number,32660
+VSD56C01,Deaths,1961,1961,-,All sexes,10,Tuberculosis deaths,Number,420
+VSD56C01,Deaths,1961,1961,-,All sexes,20,Heart disease deaths,Number,11064
+VSD56C01,Deaths,1961,1961,-,All sexes,30,Cancer deaths,Number,4704
+VSD56C01,Deaths,1961,1961,-,All sexes,-,All causes of death,Number,34763
+VSD56C01,Deaths,1962,1962,-,All sexes,10,Tuberculosis deaths,Number,426
+VSD56C01,Deaths,1962,1962,-,All sexes,20,Heart disease deaths,Number,10954
+VSD56C01,Deaths,1962,1962,-,All sexes,30,Cancer deaths,Number,4897
+VSD56C01,Deaths,1962,1962,-,All sexes,-,All causes of death,Number,33838
+VSD56C01,Deaths,1963,1963,-,All sexes,10,Tuberculosis deaths,Number,432
+VSD56C01,Deaths,1963,1963,-,All sexes,20,Heart disease deaths,Number,10794
+VSD56C01,Deaths,1963,1963,-,All sexes,30,Cancer deaths,Number,4938
+VSD56C01,Deaths,1963,1963,-,All sexes,-,All causes of death,Number,33795
+VSD56C01,Deaths,1964,1964,-,All sexes,10,Tuberculosis deaths,Number,401
+VSD56C01,Deaths,1964,1964,-,All sexes,20,Heart disease deaths,Number,10303
+VSD56C01,Deaths,1964,1964,-,All sexes,30,Cancer deaths,Number,4962
+VSD56C01,Deaths,1964,1964,-,All sexes,-,All causes of death,Number,32630
+VSD56C01,Deaths,1965,1965,-,All sexes,10,Tuberculosis deaths,Number,334
+VSD56C01,Deaths,1965,1965,-,All sexes,20,Heart disease deaths,Number,10637
+VSD56C01,Deaths,1965,1965,-,All sexes,30,Cancer deaths,Number,4979
+VSD56C01,Deaths,1965,1965,-,All sexes,-,All causes of death,Number,33022
+VSD56C01,Deaths,1966,1966,-,All sexes,10,Tuberculosis deaths,Number,341
+VSD56C01,Deaths,1966,1966,-,All sexes,20,Heart disease deaths,Number,11890
+VSD56C01,Deaths,1966,1966,-,All sexes,30,Cancer deaths,Number,5173
+VSD56C01,Deaths,1966,1966,-,All sexes,-,All causes of death,Number,35113
+VSD56C01,Deaths,1967,1967,-,All sexes,10,Tuberculosis deaths,Number,251
+VSD56C01,Deaths,1967,1967,-,All sexes,20,Heart disease deaths,Number,10669
+VSD56C01,Deaths,1967,1967,-,All sexes,30,Cancer deaths,Number,5096
+VSD56C01,Deaths,1967,1967,-,All sexes,-,All causes of death,Number,31400
+VSD56C01,Deaths,1968,1968,-,All sexes,10,Tuberculosis deaths,Number,293
+VSD56C01,Deaths,1968,1968,-,All sexes,20,Heart disease deaths,Number,10885
+VSD56C01,Deaths,1968,1968,-,All sexes,30,Cancer deaths,Number,5291
+VSD56C01,Deaths,1968,1968,-,All sexes,-,All causes of death,Number,33157
+VSD56C01,Deaths,1969,1969,-,All sexes,10,Tuberculosis deaths,Number,255
+VSD56C01,Deaths,1969,1969,-,All sexes,20,Heart disease deaths,Number,10300
+VSD56C01,Deaths,1969,1969,-,All sexes,30,Cancer deaths,Number,5534
+VSD56C01,Deaths,1969,1969,-,All sexes,-,All causes of death,Number,33734
+VSD56C01,Deaths,1970,1970,-,All sexes,10,Tuberculosis deaths,Number,221
+VSD56C01,Deaths,1970,1970,-,All sexes,20,Heart disease deaths,Number,9904
+VSD56C01,Deaths,1970,1970,-,All sexes,30,Cancer deaths,Number,5544
+VSD56C01,Deaths,1970,1970,-,All sexes,-,All causes of death,Number,33686
+VSD56C01,Deaths,1971,1971,-,All sexes,10,Tuberculosis deaths,Number,183
+VSD56C01,Deaths,1971,1971,-,All sexes,20,Heart disease deaths,Number,9658
+VSD56C01,Deaths,1971,1971,-,All sexes,30,Cancer deaths,Number,5680
+VSD56C01,Deaths,1971,1971,-,All sexes,-,All causes of death,Number,31890
+VSD56C01,Deaths,1972,1972,-,All sexes,10,Tuberculosis deaths,Number,183
+VSD56C01,Deaths,1972,1972,-,All sexes,20,Heart disease deaths,Number,10550
+VSD56C01,Deaths,1972,1972,-,All sexes,30,Cancer deaths,Number,5762
+VSD56C01,Deaths,1972,1972,-,All sexes,-,All causes of death,Number,34381
+VSD56C01,Deaths,1973,1973,-,All sexes,10,Tuberculosis deaths,Number,173
+VSD56C01,Deaths,1973,1973,-,All sexes,20,Heart disease deaths,Number,10486
+VSD56C01,Deaths,1973,1973,-,All sexes,30,Cancer deaths,Number,5803
+VSD56C01,Deaths,1973,1973,-,All sexes,-,All causes of death,Number,34192
+VSD56C01,Deaths,1974,1974,-,All sexes,10,Tuberculosis deaths,Number,163
+VSD56C01,Deaths,1974,1974,-,All sexes,20,Heart disease deaths,Number,10703
+VSD56C01,Deaths,1974,1974,-,All sexes,30,Cancer deaths,Number,6098
+VSD56C01,Deaths,1974,1974,-,All sexes,-,All causes of death,Number,34921
+VSD56C01,Deaths,1975,1975,-,All sexes,10,Tuberculosis deaths,Number,159
+VSD56C01,Deaths,1975,1975,-,All sexes,20,Heart disease deaths,Number,10514
+VSD56C01,Deaths,1975,1975,-,All sexes,30,Cancer deaths,Number,6152
+VSD56C01,Deaths,1975,1975,-,All sexes,-,All causes of death,Number,33173
+VSD56C01,Deaths,1976,1976,-,All sexes,10,Tuberculosis deaths,Number,165
+VSD56C01,Deaths,1976,1976,-,All sexes,20,Heart disease deaths,Number,10891
+VSD56C01,Deaths,1976,1976,-,All sexes,30,Cancer deaths,Number,6284
+VSD56C01,Deaths,1976,1976,-,All sexes,-,All causes of death,Number,34043
+VSD56C01,Deaths,1977,1977,-,All sexes,10,Tuberculosis deaths,Number,182
+VSD56C01,Deaths,1977,1977,-,All sexes,20,Heart disease deaths,Number,11108
+VSD56C01,Deaths,1977,1977,-,All sexes,30,Cancer deaths,Number,6145
+VSD56C01,Deaths,1977,1977,-,All sexes,-,All causes of death,Number,33632
+VSD56C01,Deaths,1978,1978,-,All sexes,10,Tuberculosis deaths,Number,206
+VSD56C01,Deaths,1978,1978,-,All sexes,20,Heart disease deaths,Number,10966
+VSD56C01,Deaths,1978,1978,-,All sexes,30,Cancer deaths,Number,6218
+VSD56C01,Deaths,1978,1978,-,All sexes,-,All causes of death,Number,33794
+VSD56C01,Deaths,1979,1979,-,All sexes,10,Tuberculosis deaths,Number,182
+VSD56C01,Deaths,1979,1979,-,All sexes,20,Heart disease deaths,Number,11438
+VSD56C01,Deaths,1979,1979,-,All sexes,30,Cancer deaths,Number,6161
+VSD56C01,Deaths,1979,1979,-,All sexes,-,All causes of death,Number,33771
+VSD56C01,Deaths,1980,1980,-,All sexes,10,Tuberculosis deaths,Number,158
+VSD56C01,Deaths,1980,1980,-,All sexes,20,Heart disease deaths,Number,11411
+VSD56C01,Deaths,1980,1980,-,All sexes,30,Cancer deaths,Number,6287
+VSD56C01,Deaths,1980,1980,-,All sexes,-,All causes of death,Number,33472
+VSD56C01,Deaths,1981,1981,-,All sexes,10,Tuberculosis deaths,Number,113
+VSD56C01,Deaths,1981,1981,-,All sexes,20,Heart disease deaths,Number,11414
+VSD56C01,Deaths,1981,1981,-,All sexes,30,Cancer deaths,Number,6220
+VSD56C01,Deaths,1981,1981,-,All sexes,-,All causes of death,Number,32929
+VSD56C01,Deaths,1982,1982,-,All sexes,10,Tuberculosis deaths,Number,119
+VSD56C01,Deaths,1982,1982,-,All sexes,20,Heart disease deaths,Number,11245
+VSD56C01,Deaths,1982,1982,-,All sexes,30,Cancer deaths,Number,6332
+VSD56C01,Deaths,1982,1982,-,All sexes,-,All causes of death,Number,32457
+VSD56C01,Deaths,1983,1983,-,All sexes,10,Tuberculosis deaths,Number,109
+VSD56C01,Deaths,1983,1983,-,All sexes,20,Heart disease deaths,Number,11503
+VSD56C01,Deaths,1983,1983,-,All sexes,30,Cancer deaths,Number,6471
+VSD56C01,Deaths,1983,1983,-,All sexes,-,All causes of death,Number,32976
+VSD56C01,Deaths,1984,1984,-,All sexes,10,Tuberculosis deaths,Number,103
+VSD56C01,Deaths,1984,1984,-,All sexes,20,Heart disease deaths,Number,11177
+VSD56C01,Deaths,1984,1984,-,All sexes,30,Cancer deaths,Number,6666
+VSD56C01,Deaths,1984,1984,-,All sexes,-,All causes of death,Number,32076
+VSD56C01,Deaths,1985,1985,-,All sexes,10,Tuberculosis deaths,Number,115
+VSD56C01,Deaths,1985,1985,-,All sexes,20,Heart disease deaths,Number,11612
+VSD56C01,Deaths,1985,1985,-,All sexes,30,Cancer deaths,Number,6689
+VSD56C01,Deaths,1985,1985,-,All sexes,-,All causes of death,Number,33213
+VSD56C01,Deaths,1986,1986,-,All sexes,10,Tuberculosis deaths,Number,90
+VSD56C01,Deaths,1986,1986,-,All sexes,20,Heart disease deaths,Number,11369
+VSD56C01,Deaths,1986,1986,-,All sexes,30,Cancer deaths,Number,6890
+VSD56C01,Deaths,1986,1986,-,All sexes,-,All causes of death,Number,33626
+VSD56C01,Deaths,1987,1987,-,All sexes,10,Tuberculosis deaths,Number,96
+VSD56C01,Deaths,1987,1987,-,All sexes,20,Heart disease deaths,Number,10610
+VSD56C01,Deaths,1987,1987,-,All sexes,30,Cancer deaths,Number,6966
+VSD56C01,Deaths,1987,1987,-,All sexes,-,All causes of death,Number,31413
+VSD56C01,Deaths,1988,1988,-,All sexes,10,Tuberculosis deaths,Number,72
+VSD56C01,Deaths,1988,1988,-,All sexes,20,Heart disease deaths,Number,10471
+VSD56C01,Deaths,1988,1988,-,All sexes,30,Cancer deaths,Number,7154
+VSD56C01,Deaths,1988,1988,-,All sexes,-,All causes of death,Number,31580
+VSD56C01,Deaths,1989,1989,-,All sexes,10,Tuberculosis deaths,Number,79
+VSD56C01,Deaths,1989,1989,-,All sexes,20,Heart disease deaths,Number,10609
+VSD56C01,Deaths,1989,1989,-,All sexes,30,Cancer deaths,Number,7339
+VSD56C01,Deaths,1989,1989,-,All sexes,-,All causes of death,Number,32111
+VSD56C01,Deaths,1990,1990,-,All sexes,10,Tuberculosis deaths,Number,68
+VSD56C01,Deaths,1990,1990,-,All sexes,20,Heart disease deaths,Number,10599
+VSD56C01,Deaths,1990,1990,-,All sexes,30,Cancer deaths,Number,7115
+VSD56C01,Deaths,1990,1990,-,All sexes,-,All causes of death,Number,31370
+VSD56C01,Deaths,1991,1991,-,All sexes,10,Tuberculosis deaths,Number,64
+VSD56C01,Deaths,1991,1991,-,All sexes,20,Heart disease deaths,Number,9928
+VSD56C01,Deaths,1991,1991,-,All sexes,30,Cancer deaths,Number,7267
+VSD56C01,Deaths,1991,1991,-,All sexes,-,All causes of death,Number,31305
+VSD56C01,Deaths,1992,1992,-,All sexes,10,Tuberculosis deaths,Number,56
+VSD56C01,Deaths,1992,1992,-,All sexes,20,Heart disease deaths,Number,9739
+VSD56C01,Deaths,1992,1992,-,All sexes,30,Cancer deaths,Number,7539
+VSD56C01,Deaths,1992,1992,-,All sexes,-,All causes of death,Number,30931
+VSD56C01,Deaths,1993,1993,-,All sexes,10,Tuberculosis deaths,Number,74
+VSD56C01,Deaths,1993,1993,-,All sexes,20,Heart disease deaths,Number,10127
+VSD56C01,Deaths,1993,1993,-,All sexes,30,Cancer deaths,Number,7589
+VSD56C01,Deaths,1993,1993,-,All sexes,-,All causes of death,Number,32148
+VSD56C01,Deaths,1994,1994,-,All sexes,10,Tuberculosis deaths,Number,52
+VSD56C01,Deaths,1994,1994,-,All sexes,20,Heart disease deaths,Number,9918
+VSD56C01,Deaths,1994,1994,-,All sexes,30,Cancer deaths,Number,7412
+VSD56C01,Deaths,1994,1994,-,All sexes,-,All causes of death,Number,30948
+VSD56C01,Deaths,1995,1995,-,All sexes,10,Tuberculosis deaths,Number,44
+VSD56C01,Deaths,1995,1995,-,All sexes,20,Heart disease deaths,Number,10181
+VSD56C01,Deaths,1995,1995,-,All sexes,30,Cancer deaths,Number,7519
+VSD56C01,Deaths,1995,1995,-,All sexes,-,All causes of death,Number,32259
+VSD56C01,Deaths,1996,1996,-,All sexes,10,Tuberculosis deaths,Number,42
+VSD56C01,Deaths,1996,1996,-,All sexes,20,Heart disease deaths,Number,9861
+VSD56C01,Deaths,1996,1996,-,All sexes,30,Cancer deaths,Number,7389
+VSD56C01,Deaths,1996,1996,-,All sexes,-,All causes of death,Number,31723
+VSD56C01,Deaths,1997,1997,-,All sexes,10,Tuberculosis deaths,Number,49
+VSD56C01,Deaths,1997,1997,-,All sexes,20,Heart disease deaths,Number,9611
+VSD56C01,Deaths,1997,1997,-,All sexes,30,Cancer deaths,Number,7486
+VSD56C01,Deaths,1997,1997,-,All sexes,-,All causes of death,Number,31581
+VSD56C01,Deaths,1998,1998,-,All sexes,10,Tuberculosis deaths,Number,54
+VSD56C01,Deaths,1998,1998,-,All sexes,20,Heart disease deaths,Number,9478
+VSD56C01,Deaths,1998,1998,-,All sexes,30,Cancer deaths,Number,7480
+VSD56C01,Deaths,1998,1998,-,All sexes,-,All causes of death,Number,31563
+VSD56C01,Deaths,1999,1999,-,All sexes,10,Tuberculosis deaths,Number,40
+VSD56C01,Deaths,1999,1999,-,All sexes,20,Heart disease deaths,Number,9272
+VSD56C01,Deaths,1999,1999,-,All sexes,30,Cancer deaths,Number,7541
+VSD56C01,Deaths,1999,1999,-,All sexes,-,All causes of death,Number,32608
+VSD56C01,Deaths,2000,2000,-,All sexes,10,Tuberculosis deaths,Number,52
+VSD56C01,Deaths,2000,2000,-,All sexes,20,Heart disease deaths,Number,8722
+VSD56C01,Deaths,2000,2000,-,All sexes,30,Cancer deaths,Number,7666
+VSD56C01,Deaths,2000,2000,-,All sexes,-,All causes of death,Number,31391
+VSD56C01,Deaths,2001,2001,-,All sexes,10,Tuberculosis deaths,Number,32
+VSD56C01,Deaths,2001,2001,-,All sexes,20,Heart disease deaths,Number,8160
+VSD56C01,Deaths,2001,2001,-,All sexes,30,Cancer deaths,Number,7632
+VSD56C01,Deaths,2001,2001,-,All sexes,-,All causes of death,Number,30212
+VSD56C01,Deaths,2002,2002,-,All sexes,10,Tuberculosis deaths,Number,41
+VSD56C01,Deaths,2002,2002,-,All sexes,20,Heart disease deaths,Number,8020
+VSD56C01,Deaths,2002,2002,-,All sexes,30,Cancer deaths,Number,7503
+VSD56C01,Deaths,2002,2002,-,All sexes,-,All causes of death,Number,29683
+VSD56C01,Deaths,2003,2003,-,All sexes,10,Tuberculosis deaths,Number,37
+VSD56C01,Deaths,2003,2003,-,All sexes,20,Heart disease deaths,Number,7564
+VSD56C01,Deaths,2003,2003,-,All sexes,30,Cancer deaths,Number,7603
+VSD56C01,Deaths,2003,2003,-,All sexes,-,All causes of death,Number,29074
+VSD56C01,Deaths,2004,2004,-,All sexes,10,Tuberculosis deaths,Number,40
+VSD56C01,Deaths,2004,2004,-,All sexes,20,Heart disease deaths,Number,7417
+VSD56C01,Deaths,2004,2004,-,All sexes,30,Cancer deaths,Number,7828
+VSD56C01,Deaths,2004,2004,-,All sexes,-,All causes of death,Number,28665
+VSD56C01,Deaths,2005,2005,-,All sexes,10,Tuberculosis deaths,Number,25
+VSD56C01,Deaths,2005,2005,-,All sexes,20,Heart disease deaths,Number,6995
+VSD56C01,Deaths,2005,2005,-,All sexes,30,Cancer deaths,Number,7749
+VSD56C01,Deaths,2005,2005,-,All sexes,-,All causes of death,Number,28260
+VSD56C01,Deaths,2006,2006,-,All sexes,10,Tuberculosis deaths,Number,41
+VSD56C01,Deaths,2006,2006,-,All sexes,20,Heart disease deaths,Number,6936
+VSD56C01,Deaths,2006,2006,-,All sexes,30,Cancer deaths,Number,8066
+VSD56C01,Deaths,2006,2006,-,All sexes,-,All causes of death,Number,28488
+VSD56C01,Deaths,2007,2007,-,All sexes,10,Tuberculosis deaths,Number,53
+VSD56C01,Deaths,2007,2007,-,All sexes,20,Heart disease deaths,Number,6866
+VSD56C01,Deaths,2007,2007,-,All sexes,30,Cancer deaths,Number,7969
+VSD56C01,Deaths,2007,2007,-,All sexes,-,All causes of death,Number,28665
+VSD56C01,Deaths,2008,2008,-,All sexes,10,Tuberculosis deaths,Number,32
+VSD56C01,Deaths,2008,2008,-,All sexes,20,Heart disease deaths,Number,6794
+VSD56C01,Deaths,2008,2008,-,All sexes,30,Cancer deaths,Number,8245
+VSD56C01,Deaths,2008,2008,-,All sexes,-,All causes of death,Number,28757
+VSD56C01,Deaths,2009,2009,-,All sexes,10,Tuberculosis deaths,Number,37
+VSD56C01,Deaths,2009,2009,-,All sexes,20,Heart disease deaths,Number,6500
+VSD56C01,Deaths,2009,2009,-,All sexes,30,Cancer deaths,Number,8387
+VSD56C01,Deaths,2009,2009,-,All sexes,-,All causes of death,Number,28855
+VSD56C01,Deaths,2010,2010,-,All sexes,10,Tuberculosis deaths,Number,36
+VSD56C01,Deaths,2010,2010,-,All sexes,20,Heart disease deaths,Number,6496
+VSD56C01,Deaths,2010,2010,-,All sexes,30,Cancer deaths,Number,8173
+VSD56C01,Deaths,2010,2010,-,All sexes,-,All causes of death,Number,28337
+VSD56C01,Deaths,2011,2011,-,All sexes,10,Tuberculosis deaths,Number,29
+VSD56C01,Deaths,2011,2011,-,All sexes,20,Heart disease deaths,Number,6242
+VSD56C01,Deaths,2011,2011,-,All sexes,30,Cancer deaths,Number,8693
+VSD56C01,Deaths,2011,2011,-,All sexes,-,All causes of death,Number,28749
+VSD56C01,Deaths,2012,2012,-,All sexes,10,Tuberculosis deaths,Number,27
+VSD56C01,Deaths,2012,2012,-,All sexes,20,Heart disease deaths,Number,6443
+VSD56C01,Deaths,2012,2012,-,All sexes,30,Cancer deaths,Number,8615
+VSD56C01,Deaths,2012,2012,-,All sexes,-,All causes of death,Number,29589
+VSD56C01,Deaths,2013,2013,-,All sexes,10,Tuberculosis deaths,Number,23
+VSD56C01,Deaths,2013,2013,-,All sexes,20,Heart disease deaths,Number,6422
+VSD56C01,Deaths,2013,2013,-,All sexes,30,Cancer deaths,Number,8771
+VSD56C01,Deaths,2013,2013,-,All sexes,-,All causes of death,Number,29954
+VSD56C01,Deaths,2014,2014,-,All sexes,10,Tuberculosis deaths,Number,24
+VSD56C01,Deaths,2014,2014,-,All sexes,20,Heart disease deaths,Number,6050
+VSD56C01,Deaths,2014,2014,-,All sexes,30,Cancer deaths,Number,9083
+VSD56C01,Deaths,2014,2014,-,All sexes,-,All causes of death,Number,29894
+VSD56C01,Deaths,2015,2015,-,All sexes,10,Tuberculosis deaths,Number,18
+VSD56C01,Deaths,2015,2015,-,All sexes,20,Heart disease deaths,Number,6405
+VSD56C01,Deaths,2015,2015,-,All sexes,30,Cancer deaths,Number,8944
+VSD56C01,Deaths,2015,2015,-,All sexes,-,All causes of death,Number,30853
+VSD56C01,Deaths,2016,2016,-,All sexes,10,Tuberculosis deaths,Number,17
+VSD56C01,Deaths,2016,2016,-,All sexes,20,Heart disease deaths,Number,6367
+VSD56C01,Deaths,2016,2016,-,All sexes,30,Cancer deaths,Number,9239
+VSD56C01,Deaths,2016,2016,-,All sexes,-,All causes of death,Number,31395
+VSD56C01,Deaths,2017,2017,-,All sexes,10,Tuberculosis deaths,Number,16
+VSD56C01,Deaths,2017,2017,-,All sexes,20,Heart disease deaths,Number,6135
+VSD56C01,Deaths,2017,2017,-,All sexes,30,Cancer deaths,Number,9204
+VSD56C01,Deaths,2017,2017,-,All sexes,-,All causes of death,Number,31240
+VSD56C01,Deaths,2018,2018,-,All sexes,10,Tuberculosis deaths,Number,25
+VSD56C01,Deaths,2018,2018,-,All sexes,20,Heart disease deaths,Number,6275
+VSD56C01,Deaths,2018,2018,-,All sexes,30,Cancer deaths,Number,9316
+VSD56C01,Deaths,2018,2018,-,All sexes,-,All causes of death,Number,32004
+VSD56C01,Deaths,2019,2019,-,All sexes,10,Tuberculosis deaths,Number,7
+VSD56C01,Deaths,2019,2019,-,All sexes,20,Heart disease deaths,Number,6167
+VSD56C01,Deaths,2019,2019,-,All sexes,30,Cancer deaths,Number,9627
+VSD56C01,Deaths,2019,2019,-,All sexes,-,All causes of death,Number,32190
+VSD56C01,Deaths,2020,2020,-,All sexes,10,Tuberculosis deaths,Number,19
+VSD56C01,Deaths,2020,2020,-,All sexes,20,Heart disease deaths,Number,6076
+VSD56C01,Deaths,2020,2020,-,All sexes,30,Cancer deaths,Number,9699
+VSD56C01,Deaths,2020,2020,-,All sexes,-,All causes of death,Number,33374
+VSD56C01,Deaths,2021,2021,-,All sexes,10,Tuberculosis deaths,Number,13
+VSD56C01,Deaths,2021,2021,-,All sexes,20,Heart disease deaths,Number,6433
+VSD56C01,Deaths,2021,2021,-,All sexes,30,Cancer deaths,Number,9680
+VSD56C01,Deaths,2021,2021,-,All sexes,-,All causes of death,Number,35336
+VSD56C01,Deaths,2022,2022,-,All sexes,10,Tuberculosis deaths,Number,11
+VSD56C01,Deaths,2022,2022,-,All sexes,20,Heart disease deaths,Number,6803
+VSD56C01,Deaths,2022,2022,-,All sexes,30,Cancer deaths,Number,10120
+VSD56C01,Deaths,2022,2022,-,All sexes,-,All causes of death,Number,36205
+VSD56C01,Deaths,2023,2023,-,All sexes,10,Tuberculosis deaths,Number,14
+VSD56C01,Deaths,2023,2023,-,All sexes,20,Heart disease deaths,Number,6620
+VSD56C01,Deaths,2023,2023,-,All sexes,30,Cancer deaths,Number,10221
+VSD56C01,Deaths,2023,2023,-,All sexes,-,All causes of death,Number,35649
+VSD56C02,"Death rate per 100,000 persons",1922,1922,-,All sexes,10,Tuberculosis deaths,Rate,152.7
+VSD56C02,"Death rate per 100,000 persons",1922,1922,-,All sexes,20,Heart disease deaths,Rate,152.5
+VSD56C02,"Death rate per 100,000 persons",1922,1922,-,All sexes,30,Cancer deaths,Rate,83.5
+VSD56C02,"Death rate per 100,000 persons",1922,1922,-,All sexes,-,All causes of death,Rate,1474.1
+VSD56C02,"Death rate per 100,000 persons",1923,1923,-,All sexes,10,Tuberculosis deaths,Rate,148.2
+VSD56C02,"Death rate per 100,000 persons",1923,1923,-,All sexes,20,Heart disease deaths,Rate,154
+VSD56C02,"Death rate per 100,000 persons",1923,1923,-,All sexes,30,Cancer deaths,Rate,90.6
+VSD56C02,"Death rate per 100,000 persons",1923,1923,-,All sexes,-,All causes of death,Rate,1400.7
+VSD56C02,"Death rate per 100,000 persons",1924,1924,-,All sexes,10,Tuberculosis deaths,Rate,152.5
+VSD56C02,"Death rate per 100,000 persons",1924,1924,-,All sexes,20,Heart disease deaths,Rate,159.5
+VSD56C02,"Death rate per 100,000 persons",1924,1924,-,All sexes,30,Cancer deaths,Rate,96.6
+VSD56C02,"Death rate per 100,000 persons",1924,1924,-,All sexes,-,All causes of death,Rate,1503.5
+VSD56C02,"Death rate per 100,000 persons",1925,1925,-,All sexes,10,Tuberculosis deaths,Rate,156.5
+VSD56C02,"Death rate per 100,000 persons",1925,1925,-,All sexes,20,Heart disease deaths,Rate,166.3
+VSD56C02,"Death rate per 100,000 persons",1925,1925,-,All sexes,30,Cancer deaths,Rate,93.8
+VSD56C02,"Death rate per 100,000 persons",1925,1925,-,All sexes,-,All causes of death,Rate,1462.3
+VSD56C02,"Death rate per 100,000 persons",1926,1926,-,All sexes,10,Tuberculosis deaths,Rate,146.8
+VSD56C02,"Death rate per 100,000 persons",1926,1926,-,All sexes,20,Heart disease deaths,Rate,156.7
+VSD56C02,"Death rate per 100,000 persons",1926,1926,-,All sexes,30,Cancer deaths,Rate,101.7
+VSD56C02,"Death rate per 100,000 persons",1926,1926,-,All sexes,-,All causes of death,Rate,1404.9
+VSD56C02,"Death rate per 100,000 persons",1927,1927,-,All sexes,10,Tuberculosis deaths,Rate,145.5
+VSD56C02,"Death rate per 100,000 persons",1927,1927,-,All sexes,20,Heart disease deaths,Rate,170.1
+VSD56C02,"Death rate per 100,000 persons",1927,1927,-,All sexes,30,Cancer deaths,Rate,105.3
+VSD56C02,"Death rate per 100,000 persons",1927,1927,-,All sexes,-,All causes of death,Rate,1477.1
+VSD56C02,"Death rate per 100,000 persons",1928,1928,-,All sexes,10,Tuberculosis deaths,Rate,137.5
+VSD56C02,"Death rate per 100,000 persons",1928,1928,-,All sexes,20,Heart disease deaths,Rate,173.8
+VSD56C02,"Death rate per 100,000 persons",1928,1928,-,All sexes,30,Cancer deaths,Rate,108.4
+VSD56C02,"Death rate per 100,000 persons",1928,1928,-,All sexes,-,All causes of death,Rate,1419.6
+VSD56C02,"Death rate per 100,000 persons",1929,1929,-,All sexes,10,Tuberculosis deaths,Rate,131.9
+VSD56C02,"Death rate per 100,000 persons",1929,1929,-,All sexes,20,Heart disease deaths,Rate,191.2
+VSD56C02,"Death rate per 100,000 persons",1929,1929,-,All sexes,30,Cancer deaths,Rate,106.1
+VSD56C02,"Death rate per 100,000 persons",1929,1929,-,All sexes,-,All causes of death,Rate,1463.8
+VSD56C02,"Death rate per 100,000 persons",1930,1930,-,All sexes,10,Tuberculosis deaths,Rate,130.7
+VSD56C02,"Death rate per 100,000 persons",1930,1930,-,All sexes,20,Heart disease deaths,Rate,203.6
+VSD56C02,"Death rate per 100,000 persons",1930,1930,-,All sexes,30,Cancer deaths,Rate,113.7
+VSD56C02,"Death rate per 100,000 persons",1930,1930,-,All sexes,-,All causes of death,Rate,1424.7
+VSD56C02,"Death rate per 100,000 persons",1931,1931,-,All sexes,10,Tuberculosis deaths,Rate,133
+VSD56C02,"Death rate per 100,000 persons",1931,1931,-,All sexes,20,Heart disease deaths,Rate,205.4
+VSD56C02,"Death rate per 100,000 persons",1931,1931,-,All sexes,30,Cancer deaths,Rate,112.3
+VSD56C02,"Death rate per 100,000 persons",1931,1931,-,All sexes,-,All causes of death,Rate,1464.3
+VSD56C02,"Death rate per 100,000 persons",1932,1932,-,All sexes,10,Tuberculosis deaths,Rate,124.7
+VSD56C02,"Death rate per 100,000 persons",1932,1932,-,All sexes,20,Heart disease deaths,Rate,208.1
+VSD56C02,"Death rate per 100,000 persons",1932,1932,-,All sexes,30,Cancer deaths,Rate,112.3
+VSD56C02,"Death rate per 100,000 persons",1932,1932,-,All sexes,-,All causes of death,Rate,1457.6
+VSD56C02,"Death rate per 100,000 persons",1933,1933,-,All sexes,10,Tuberculosis deaths,Rate,118.5
+VSD56C02,"Death rate per 100,000 persons",1933,1933,-,All sexes,20,Heart disease deaths,Rate,210.4
+VSD56C02,"Death rate per 100,000 persons",1933,1933,-,All sexes,30,Cancer deaths,Rate,110.3
+VSD56C02,"Death rate per 100,000 persons",1933,1933,-,All sexes,-,All causes of death,Rate,1368.6
+VSD56C02,"Death rate per 100,000 persons",1934,1934,-,All sexes,10,Tuberculosis deaths,Rate,118.3
+VSD56C02,"Death rate per 100,000 persons",1934,1934,-,All sexes,20,Heart disease deaths,Rate,221.6
+VSD56C02,"Death rate per 100,000 persons",1934,1934,-,All sexes,30,Cancer deaths,Rate,114.6
+VSD56C02,"Death rate per 100,000 persons",1934,1934,-,All sexes,-,All causes of death,Rate,1315.5
+VSD56C02,"Death rate per 100,000 persons",1935,1935,-,All sexes,10,Tuberculosis deaths,Rate,126.9
+VSD56C02,"Death rate per 100,000 persons",1935,1935,-,All sexes,20,Heart disease deaths,Rate,236.5
+VSD56C02,"Death rate per 100,000 persons",1935,1935,-,All sexes,30,Cancer deaths,Rate,118.6
+VSD56C02,"Death rate per 100,000 persons",1935,1935,-,All sexes,-,All causes of death,Rate,1398.3
+VSD56C02,"Death rate per 100,000 persons",1936,1936,-,All sexes,10,Tuberculosis deaths,Rate,117.3
+VSD56C02,"Death rate per 100,000 persons",1936,1936,-,All sexes,20,Heart disease deaths,Rate,257
+VSD56C02,"Death rate per 100,000 persons",1936,1936,-,All sexes,30,Cancer deaths,Rate,120.4
+VSD56C02,"Death rate per 100,000 persons",1936,1936,-,All sexes,-,All causes of death,Rate,1435.3
+VSD56C02,"Death rate per 100,000 persons",1937,1937,-,All sexes,10,Tuberculosis deaths,Rate,123.4
+VSD56C02,"Death rate per 100,000 persons",1937,1937,-,All sexes,20,Heart disease deaths,Rate,267.1
+VSD56C02,"Death rate per 100,000 persons",1937,1937,-,All sexes,30,Cancer deaths,Rate,125.8
+VSD56C02,"Death rate per 100,000 persons",1937,1937,-,All sexes,-,All causes of death,Rate,1529.4
+VSD56C02,"Death rate per 100,000 persons",1938,1938,-,All sexes,10,Tuberculosis deaths,Rate,109.5
+VSD56C02,"Death rate per 100,000 persons",1938,1938,-,All sexes,20,Heart disease deaths,Rate,265.1
+VSD56C02,"Death rate per 100,000 persons",1938,1938,-,All sexes,30,Cancer deaths,Rate,126.1
+VSD56C02,"Death rate per 100,000 persons",1938,1938,-,All sexes,-,All causes of death,Rate,1363.3
+VSD56C02,"Death rate per 100,000 persons",1939,1939,-,All sexes,10,Tuberculosis deaths,Rate,112.6
+VSD56C02,"Death rate per 100,000 persons",1939,1939,-,All sexes,20,Heart disease deaths,Rate,290.8
+VSD56C02,"Death rate per 100,000 persons",1939,1939,-,All sexes,30,Cancer deaths,Rate,127.4
+VSD56C02,"Death rate per 100,000 persons",1939,1939,-,All sexes,-,All causes of death,Rate,1421.8
+VSD56C02,"Death rate per 100,000 persons",1940,1940,-,All sexes,10,Tuberculosis deaths,Rate,124.6
+VSD56C02,"Death rate per 100,000 persons",1940,1940,-,All sexes,20,Heart disease deaths,Rate,301.1
+VSD56C02,"Death rate per 100,000 persons",1940,1940,-,All sexes,30,Cancer deaths,Rate,127.6
+VSD56C02,"Death rate per 100,000 persons",1940,1940,-,All sexes,-,All causes of death,Rate,1416
+VSD56C02,"Death rate per 100,000 persons",1941,1941,-,All sexes,10,Tuberculosis deaths,Rate,124
+VSD56C02,"Death rate per 100,000 persons",1941,1941,-,All sexes,20,Heart disease deaths,Rate,312
+VSD56C02,"Death rate per 100,000 persons",1941,1941,-,All sexes,30,Cancer deaths,Rate,126.6
+VSD56C02,"Death rate per 100,000 persons",1941,1941,-,All sexes,-,All causes of death,Rate,1463.3
+VSD56C02,"Death rate per 100,000 persons",1942,1942,-,All sexes,10,Tuberculosis deaths,Rate,146.7
+VSD56C02,"Death rate per 100,000 persons",1942,1942,-,All sexes,20,Heart disease deaths,Rate,288.6
+VSD56C02,"Death rate per 100,000 persons",1942,1942,-,All sexes,30,Cancer deaths,Rate,136.9
+VSD56C02,"Death rate per 100,000 persons",1942,1942,-,All sexes,-,All causes of death,Rate,1405.3
+VSD56C02,"Death rate per 100,000 persons",1943,1943,-,All sexes,10,Tuberculosis deaths,Rate,146.2
+VSD56C02,"Death rate per 100,000 persons",1943,1943,-,All sexes,20,Heart disease deaths,Rate,314.5
+VSD56C02,"Death rate per 100,000 persons",1943,1943,-,All sexes,30,Cancer deaths,Rate,137.2
+VSD56C02,"Death rate per 100,000 persons",1943,1943,-,All sexes,-,All causes of death,Rate,1476.4
+VSD56C02,"Death rate per 100,000 persons",1944,1944,-,All sexes,10,Tuberculosis deaths,Rate,130.4
+VSD56C02,"Death rate per 100,000 persons",1944,1944,-,All sexes,20,Heart disease deaths,Rate,343.4
+VSD56C02,"Death rate per 100,000 persons",1944,1944,-,All sexes,30,Cancer deaths,Rate,141.8
+VSD56C02,"Death rate per 100,000 persons",1944,1944,-,All sexes,-,All causes of death,Rate,1532.9
+VSD56C02,"Death rate per 100,000 persons",1945,1945,-,All sexes,10,Tuberculosis deaths,Rate,125.1
+VSD56C02,"Death rate per 100,000 persons",1945,1945,-,All sexes,20,Heart disease deaths,Rate,343.5
+VSD56C02,"Death rate per 100,000 persons",1945,1945,-,All sexes,30,Cancer deaths,Rate,133.9
+VSD56C02,"Death rate per 100,000 persons",1945,1945,-,All sexes,-,All causes of death,Rate,1448.6
+VSD56C02,"Death rate per 100,000 persons",1946,1946,-,All sexes,10,Tuberculosis deaths,Rate,114.6
+VSD56C02,"Death rate per 100,000 persons",1946,1946,-,All sexes,20,Heart disease deaths,Rate,342.2
+VSD56C02,"Death rate per 100,000 persons",1946,1946,-,All sexes,30,Cancer deaths,Rate,136.1
+VSD56C02,"Death rate per 100,000 persons",1946,1946,-,All sexes,-,All causes of death,Rate,1402
+VSD56C02,"Death rate per 100,000 persons",1947,1947,-,All sexes,10,Tuberculosis deaths,Rate,124.4
+VSD56C02,"Death rate per 100,000 persons",1947,1947,-,All sexes,20,Heart disease deaths,Rate,373.8
+VSD56C02,"Death rate per 100,000 persons",1947,1947,-,All sexes,30,Cancer deaths,Rate,133.2
+VSD56C02,"Death rate per 100,000 persons",1947,1947,-,All sexes,-,All causes of death,Rate,1481.5
+VSD56C02,"Death rate per 100,000 persons",1948,1948,-,All sexes,10,Tuberculosis deaths,Rate,104
+VSD56C02,"Death rate per 100,000 persons",1948,1948,-,All sexes,20,Heart disease deaths,Rate,320.4
+VSD56C02,"Death rate per 100,000 persons",1948,1948,-,All sexes,30,Cancer deaths,Rate,136.5
+VSD56C02,"Death rate per 100,000 persons",1948,1948,-,All sexes,-,All causes of death,Rate,1218
+VSD56C02,"Death rate per 100,000 persons",1949,1949,-,All sexes,10,Tuberculosis deaths,Rate,91
+VSD56C02,"Death rate per 100,000 persons",1949,1949,-,All sexes,20,Heart disease deaths,Rate,336
+VSD56C02,"Death rate per 100,000 persons",1949,1949,-,All sexes,30,Cancer deaths,Rate,139.6
+VSD56C02,"Death rate per 100,000 persons",1949,1949,-,All sexes,-,All causes of death,Rate,1276.8
+VSD56C02,"Death rate per 100,000 persons",1950,1950,-,All sexes,10,Tuberculosis deaths,Rate,80.2
+VSD56C02,"Death rate per 100,000 persons",1950,1950,-,All sexes,20,Heart disease deaths,Rate,352.4
+VSD56C02,"Death rate per 100,000 persons",1950,1950,-,All sexes,30,Cancer deaths,Rate,141.9
+VSD56C02,"Death rate per 100,000 persons",1950,1950,-,All sexes,-,All causes of death,Rate,1271.2
+VSD56C02,"Death rate per 100,000 persons",1951,1951,-,All sexes,10,Tuberculosis deaths,Rate,73
+VSD56C02,"Death rate per 100,000 persons",1951,1951,-,All sexes,20,Heart disease deaths,Rate,375.5
+VSD56C02,"Death rate per 100,000 persons",1951,1951,-,All sexes,30,Cancer deaths,Rate,149.4
+VSD56C02,"Death rate per 100,000 persons",1951,1951,-,All sexes,-,All causes of death,Rate,1431.5
+VSD56C02,"Death rate per 100,000 persons",1952,1952,-,All sexes,10,Tuberculosis deaths,Rate,53.5
+VSD56C02,"Death rate per 100,000 persons",1952,1952,-,All sexes,20,Heart disease deaths,Rate,337.9
+VSD56C02,"Death rate per 100,000 persons",1952,1952,-,All sexes,30,Cancer deaths,Rate,147.5
+VSD56C02,"Death rate per 100,000 persons",1952,1952,-,All sexes,-,All causes of death,Rate,1188.8
+VSD56C02,"Death rate per 100,000 persons",1953,1953,-,All sexes,10,Tuberculosis deaths,Rate,40.3
+VSD56C02,"Death rate per 100,000 persons",1953,1953,-,All sexes,20,Heart disease deaths,Rate,327.2
+VSD56C02,"Death rate per 100,000 persons",1953,1953,-,All sexes,30,Cancer deaths,Rate,151.8
+VSD56C02,"Death rate per 100,000 persons",1953,1953,-,All sexes,-,All causes of death,Rate,1173
+VSD56C02,"Death rate per 100,000 persons",1954,1954,-,All sexes,10,Tuberculosis deaths,Rate,34.2
+VSD56C02,"Death rate per 100,000 persons",1954,1954,-,All sexes,20,Heart disease deaths,Rate,361.4
+VSD56C02,"Death rate per 100,000 persons",1954,1954,-,All sexes,30,Cancer deaths,Rate,156.2
+VSD56C02,"Death rate per 100,000 persons",1954,1954,-,All sexes,-,All causes of death,Rate,1208.2
+VSD56C02,"Death rate per 100,000 persons",1955,1955,-,All sexes,10,Tuberculosis deaths,Rate,30.4
+VSD56C02,"Death rate per 100,000 persons",1955,1955,-,All sexes,20,Heart disease deaths,Rate,384.1
+VSD56C02,"Death rate per 100,000 persons",1955,1955,-,All sexes,30,Cancer deaths,Rate,155.2
+VSD56C02,"Death rate per 100,000 persons",1955,1955,-,All sexes,-,All causes of death,Rate,1258.6
+VSD56C02,"Death rate per 100,000 persons",1956,1956,-,All sexes,10,Tuberculosis deaths,Rate,23.8
+VSD56C02,"Death rate per 100,000 persons",1956,1956,-,All sexes,20,Heart disease deaths,Rate,352.3
+VSD56C02,"Death rate per 100,000 persons",1956,1956,-,All sexes,30,Cancer deaths,Rate,157.7
+VSD56C02,"Death rate per 100,000 persons",1956,1956,-,All sexes,-,All causes of death,Rate,1169.9
+VSD56C02,"Death rate per 100,000 persons",1957,1957,-,All sexes,10,Tuberculosis deaths,Rate,24.1
+VSD56C02,"Death rate per 100,000 persons",1957,1957,-,All sexes,20,Heart disease deaths,Rate,357.3
+VSD56C02,"Death rate per 100,000 persons",1957,1957,-,All sexes,30,Cancer deaths,Rate,167
+VSD56C02,"Death rate per 100,000 persons",1957,1957,-,All sexes,-,All causes of death,Rate,1189.2
+VSD56C02,"Death rate per 100,000 persons",1958,1958,-,All sexes,10,Tuberculosis deaths,Rate,20.4
+VSD56C02,"Death rate per 100,000 persons",1958,1958,-,All sexes,20,Heart disease deaths,Rate,385
+VSD56C02,"Death rate per 100,000 persons",1958,1958,-,All sexes,30,Cancer deaths,Rate,164.1
+VSD56C02,"Death rate per 100,000 persons",1958,1958,-,All sexes,-,All causes of death,Rate,1200.5
+VSD56C02,"Death rate per 100,000 persons",1959,1959,-,All sexes,10,Tuberculosis deaths,Rate,18.2
+VSD56C02,"Death rate per 100,000 persons",1959,1959,-,All sexes,20,Heart disease deaths,Rate,380.6
+VSD56C02,"Death rate per 100,000 persons",1959,1959,-,All sexes,30,Cancer deaths,Rate,167.9
+VSD56C02,"Death rate per 100,000 persons",1959,1959,-,All sexes,-,All causes of death,Rate,1203.4
+VSD56C02,"Death rate per 100,000 persons",1960,1960,-,All sexes,10,Tuberculosis deaths,Rate,16.5
+VSD56C02,"Death rate per 100,000 persons",1960,1960,-,All sexes,20,Heart disease deaths,Rate,375.4
+VSD56C02,"Death rate per 100,000 persons",1960,1960,-,All sexes,30,Cancer deaths,Rate,168.1
+VSD56C02,"Death rate per 100,000 persons",1960,1960,-,All sexes,-,All causes of death,Rate,1153.2
+VSD56C02,"Death rate per 100,000 persons",1961,1961,-,All sexes,10,Tuberculosis deaths,Rate,14.9
+VSD56C02,"Death rate per 100,000 persons",1961,1961,-,All sexes,20,Heart disease deaths,Rate,392.6
+VSD56C02,"Death rate per 100,000 persons",1961,1961,-,All sexes,30,Cancer deaths,Rate,166.9
+VSD56C02,"Death rate per 100,000 persons",1961,1961,-,All sexes,-,All causes of death,Rate,1233.5
+VSD56C02,"Death rate per 100,000 persons",1962,1962,-,All sexes,10,Tuberculosis deaths,Rate,15.1
+VSD56C02,"Death rate per 100,000 persons",1962,1962,-,All sexes,20,Heart disease deaths,Rate,387.1
+VSD56C02,"Death rate per 100,000 persons",1962,1962,-,All sexes,30,Cancer deaths,Rate,173
+VSD56C02,"Death rate per 100,000 persons",1962,1962,-,All sexes,-,All causes of death,Rate,1195.6
+VSD56C02,"Death rate per 100,000 persons",1963,1963,-,All sexes,10,Tuberculosis deaths,Rate,15.2
+VSD56C02,"Death rate per 100,000 persons",1963,1963,-,All sexes,20,Heart disease deaths,Rate,378.7
+VSD56C02,"Death rate per 100,000 persons",1963,1963,-,All sexes,30,Cancer deaths,Rate,173.3
+VSD56C02,"Death rate per 100,000 persons",1963,1963,-,All sexes,-,All causes of death,Rate,1185.8
+VSD56C02,"Death rate per 100,000 persons",1964,1964,-,All sexes,10,Tuberculosis deaths,Rate,14
+VSD56C02,"Death rate per 100,000 persons",1964,1964,-,All sexes,20,Heart disease deaths,Rate,359.8
+VSD56C02,"Death rate per 100,000 persons",1964,1964,-,All sexes,30,Cancer deaths,Rate,173.3
+VSD56C02,"Death rate per 100,000 persons",1964,1964,-,All sexes,-,All causes of death,Rate,1139.4
+VSD56C02,"Death rate per 100,000 persons",1965,1965,-,All sexes,10,Tuberculosis deaths,Rate,11.6
+VSD56C02,"Death rate per 100,000 persons",1965,1965,-,All sexes,20,Heart disease deaths,Rate,369.9
+VSD56C02,"Death rate per 100,000 persons",1965,1965,-,All sexes,30,Cancer deaths,Rate,173.1
+VSD56C02,"Death rate per 100,000 persons",1965,1965,-,All sexes,-,All causes of death,Rate,1148.3
+VSD56C02,"Death rate per 100,000 persons",1966,1966,-,All sexes,10,Tuberculosis deaths,Rate,11.8
+VSD56C02,"Death rate per 100,000 persons",1966,1966,-,All sexes,20,Heart disease deaths,Rate,412.3
+VSD56C02,"Death rate per 100,000 persons",1966,1966,-,All sexes,30,Cancer deaths,Rate,179.4
+VSD56C02,"Death rate per 100,000 persons",1966,1966,-,All sexes,-,All causes of death,Rate,1217.5
+VSD56C02,"Death rate per 100,000 persons",1967,1967,-,All sexes,10,Tuberculosis deaths,Rate,8.7
+VSD56C02,"Death rate per 100,000 persons",1967,1967,-,All sexes,20,Heart disease deaths,Rate,367.9
+VSD56C02,"Death rate per 100,000 persons",1967,1967,-,All sexes,30,Cancer deaths,Rate,175.7
+VSD56C02,"Death rate per 100,000 persons",1967,1967,-,All sexes,-,All causes of death,Rate,1082.9
+VSD56C02,"Death rate per 100,000 persons",1968,1968,-,All sexes,10,Tuberculosis deaths,Rate,10.1
+VSD56C02,"Death rate per 100,000 persons",1968,1968,-,All sexes,20,Heart disease deaths,Rate,373.8
+VSD56C02,"Death rate per 100,000 persons",1968,1968,-,All sexes,30,Cancer deaths,Rate,181.7
+VSD56C02,"Death rate per 100,000 persons",1968,1968,-,All sexes,-,All causes of death,Rate,1138.6
+VSD56C02,"Death rate per 100,000 persons",1969,1969,-,All sexes,10,Tuberculosis deaths,Rate,8.7
+VSD56C02,"Death rate per 100,000 persons",1969,1969,-,All sexes,20,Heart disease deaths,Rate,352.1
+VSD56C02,"Death rate per 100,000 persons",1969,1969,-,All sexes,30,Cancer deaths,Rate,189.2
+VSD56C02,"Death rate per 100,000 persons",1969,1969,-,All sexes,-,All causes of death,Rate,1153.2
+VSD56C02,"Death rate per 100,000 persons",1970,1970,-,All sexes,10,Tuberculosis deaths,Rate,7.5
+VSD56C02,"Death rate per 100,000 persons",1970,1970,-,All sexes,20,Heart disease deaths,Rate,335.7
+VSD56C02,"Death rate per 100,000 persons",1970,1970,-,All sexes,30,Cancer deaths,Rate,187.9
+VSD56C02,"Death rate per 100,000 persons",1970,1970,-,All sexes,-,All causes of death,Rate,1141.9
+VSD56C02,"Death rate per 100,000 persons",1971,1971,-,All sexes,10,Tuberculosis deaths,Rate,6.1
+VSD56C02,"Death rate per 100,000 persons",1971,1971,-,All sexes,20,Heart disease deaths,Rate,324.3
+VSD56C02,"Death rate per 100,000 persons",1971,1971,-,All sexes,30,Cancer deaths,Rate,190.7
+VSD56C02,"Death rate per 100,000 persons",1971,1971,-,All sexes,-,All causes of death,Rate,1070.8
+VSD56C02,"Death rate per 100,000 persons",1972,1972,-,All sexes,10,Tuberculosis deaths,Rate,6.1
+VSD56C02,"Death rate per 100,000 persons",1972,1972,-,All sexes,20,Heart disease deaths,Rate,348.8
+VSD56C02,"Death rate per 100,000 persons",1972,1972,-,All sexes,30,Cancer deaths,Rate,190.5
+VSD56C02,"Death rate per 100,000 persons",1972,1972,-,All sexes,-,All causes of death,Rate,1136.8
+VSD56C02,"Death rate per 100,000 persons",1973,1973,-,All sexes,10,Tuberculosis deaths,Rate,5.6
+VSD56C02,"Death rate per 100,000 persons",1973,1973,-,All sexes,20,Heart disease deaths,Rate,341.2
+VSD56C02,"Death rate per 100,000 persons",1973,1973,-,All sexes,30,Cancer deaths,Rate,188.8
+VSD56C02,"Death rate per 100,000 persons",1973,1973,-,All sexes,-,All causes of death,Rate,1112.7
+VSD56C02,"Death rate per 100,000 persons",1974,1974,-,All sexes,10,Tuberculosis deaths,Rate,5.2
+VSD56C02,"Death rate per 100,000 persons",1974,1974,-,All sexes,20,Heart disease deaths,Rate,342.6
+VSD56C02,"Death rate per 100,000 persons",1974,1974,-,All sexes,30,Cancer deaths,Rate,195.2
+VSD56C02,"Death rate per 100,000 persons",1974,1974,-,All sexes,-,All causes of death,Rate,1117.9
+VSD56C02,"Death rate per 100,000 persons",1975,1975,-,All sexes,10,Tuberculosis deaths,Rate,5
+VSD56C02,"Death rate per 100,000 persons",1975,1975,-,All sexes,20,Heart disease deaths,Rate,330.9
+VSD56C02,"Death rate per 100,000 persons",1975,1975,-,All sexes,30,Cancer deaths,Rate,193.6
+VSD56C02,"Death rate per 100,000 persons",1975,1975,-,All sexes,-,All causes of death,Rate,1044.1
+VSD56C02,"Death rate per 100,000 persons",1976,1976,-,All sexes,10,Tuberculosis deaths,Rate,5.1
+VSD56C02,"Death rate per 100,000 persons",1976,1976,-,All sexes,20,Heart disease deaths,Rate,337.4
+VSD56C02,"Death rate per 100,000 persons",1976,1976,-,All sexes,30,Cancer deaths,Rate,194.7
+VSD56C02,"Death rate per 100,000 persons",1976,1976,-,All sexes,-,All causes of death,Rate,1054.7
+VSD56C02,"Death rate per 100,000 persons",1977,1977,-,All sexes,10,Tuberculosis deaths,Rate,5.6
+VSD56C02,"Death rate per 100,000 persons",1977,1977,-,All sexes,20,Heart disease deaths,Rate,339.5
+VSD56C02,"Death rate per 100,000 persons",1977,1977,-,All sexes,30,Cancer deaths,Rate,187.8
+VSD56C02,"Death rate per 100,000 persons",1977,1977,-,All sexes,-,All causes of death,Rate,1027.9
+VSD56C02,"Death rate per 100,000 persons",1978,1978,-,All sexes,10,Tuberculosis deaths,Rate,6.2
+VSD56C02,"Death rate per 100,000 persons",1978,1978,-,All sexes,20,Heart disease deaths,Rate,330.9
+VSD56C02,"Death rate per 100,000 persons",1978,1978,-,All sexes,30,Cancer deaths,Rate,187.6
+VSD56C02,"Death rate per 100,000 persons",1978,1978,-,All sexes,-,All causes of death,Rate,1019.7
+VSD56C02,"Death rate per 100,000 persons",1979,1979,-,All sexes,10,Tuberculosis deaths,Rate,5.4
+VSD56C02,"Death rate per 100,000 persons",1979,1979,-,All sexes,20,Heart disease deaths,Rate,339.6
+VSD56C02,"Death rate per 100,000 persons",1979,1979,-,All sexes,30,Cancer deaths,Rate,182.9
+VSD56C02,"Death rate per 100,000 persons",1979,1979,-,All sexes,-,All causes of death,Rate,1002.6
+VSD56C02,"Death rate per 100,000 persons",1980,1980,-,All sexes,10,Tuberculosis deaths,Rate,4.6
+VSD56C02,"Death rate per 100,000 persons",1980,1980,-,All sexes,20,Heart disease deaths,Rate,335.5
+VSD56C02,"Death rate per 100,000 persons",1980,1980,-,All sexes,30,Cancer deaths,Rate,184.9
+VSD56C02,"Death rate per 100,000 persons",1980,1980,-,All sexes,-,All causes of death,Rate,984.2
+VSD56C02,"Death rate per 100,000 persons",1981,1981,-,All sexes,10,Tuberculosis deaths,Rate,3.3
+VSD56C02,"Death rate per 100,000 persons",1981,1981,-,All sexes,20,Heart disease deaths,Rate,331.5
+VSD56C02,"Death rate per 100,000 persons",1981,1981,-,All sexes,30,Cancer deaths,Rate,180.6
+VSD56C02,"Death rate per 100,000 persons",1981,1981,-,All sexes,-,All causes of death,Rate,956.3
+VSD56C02,"Death rate per 100,000 persons",1982,1982,-,All sexes,10,Tuberculosis deaths,Rate,3.4
+VSD56C02,"Death rate per 100,000 persons",1982,1982,-,All sexes,20,Heart disease deaths,Rate,323.1
+VSD56C02,"Death rate per 100,000 persons",1982,1982,-,All sexes,30,Cancer deaths,Rate,182
+VSD56C02,"Death rate per 100,000 persons",1982,1982,-,All sexes,-,All causes of death,Rate,932.7
+VSD56C02,"Death rate per 100,000 persons",1983,1983,-,All sexes,10,Tuberculosis deaths,Rate,3.1
+VSD56C02,"Death rate per 100,000 persons",1983,1983,-,All sexes,20,Heart disease deaths,Rate,328.3
+VSD56C02,"Death rate per 100,000 persons",1983,1983,-,All sexes,30,Cancer deaths,Rate,184.7
+VSD56C02,"Death rate per 100,000 persons",1983,1983,-,All sexes,-,All causes of death,Rate,941.1
+VSD56C02,"Death rate per 100,000 persons",1984,1984,-,All sexes,10,Tuberculosis deaths,Rate,2.9
+VSD56C02,"Death rate per 100,000 persons",1984,1984,-,All sexes,20,Heart disease deaths,Rate,316.7
+VSD56C02,"Death rate per 100,000 persons",1984,1984,-,All sexes,30,Cancer deaths,Rate,188.9
+VSD56C02,"Death rate per 100,000 persons",1984,1984,-,All sexes,-,All causes of death,Rate,908.9
+VSD56C02,"Death rate per 100,000 persons",1985,1985,-,All sexes,10,Tuberculosis deaths,Rate,3.2
+VSD56C02,"Death rate per 100,000 persons",1985,1985,-,All sexes,20,Heart disease deaths,Rate,328
+VSD56C02,"Death rate per 100,000 persons",1985,1985,-,All sexes,30,Cancer deaths,Rate,189
+VSD56C02,"Death rate per 100,000 persons",1985,1985,-,All sexes,-,All causes of death,Rate,938.2
+VSD56C02,"Death rate per 100,000 persons",1986,1986,-,All sexes,10,Tuberculosis deaths,Rate,2.5
+VSD56C02,"Death rate per 100,000 persons",1986,1986,-,All sexes,20,Heart disease deaths,Rate,321.1
+VSD56C02,"Death rate per 100,000 persons",1986,1986,-,All sexes,30,Cancer deaths,Rate,194.6
+VSD56C02,"Death rate per 100,000 persons",1986,1986,-,All sexes,-,All causes of death,Rate,949.7
+VSD56C02,"Death rate per 100,000 persons",1987,1987,-,All sexes,10,Tuberculosis deaths,Rate,2.7
+VSD56C02,"Death rate per 100,000 persons",1987,1987,-,All sexes,20,Heart disease deaths,Rate,299.2
+VSD56C02,"Death rate per 100,000 persons",1987,1987,-,All sexes,30,Cancer deaths,Rate,196.4
+VSD56C02,"Death rate per 100,000 persons",1987,1987,-,All sexes,-,All causes of death,Rate,885.7
+VSD56C02,"Death rate per 100,000 persons",1988,1988,-,All sexes,10,Tuberculosis deaths,Rate,2
+VSD56C02,"Death rate per 100,000 persons",1988,1988,-,All sexes,20,Heart disease deaths,Rate,296.6
+VSD56C02,"Death rate per 100,000 persons",1988,1988,-,All sexes,30,Cancer deaths,Rate,202.6
+VSD56C02,"Death rate per 100,000 persons",1988,1988,-,All sexes,-,All causes of death,Rate,894.4
+VSD56C02,"Death rate per 100,000 persons",1989,1989,-,All sexes,10,Tuberculosis deaths,Rate,2.3
+VSD56C02,"Death rate per 100,000 persons",1989,1989,-,All sexes,20,Heart disease deaths,Rate,302.3
+VSD56C02,"Death rate per 100,000 persons",1989,1989,-,All sexes,30,Cancer deaths,Rate,209.1
+VSD56C02,"Death rate per 100,000 persons",1989,1989,-,All sexes,-,All causes of death,Rate,915
+VSD56C02,"Death rate per 100,000 persons",1990,1990,-,All sexes,10,Tuberculosis deaths,Rate,1.9
+VSD56C02,"Death rate per 100,000 persons",1990,1990,-,All sexes,20,Heart disease deaths,Rate,302.3
+VSD56C02,"Death rate per 100,000 persons",1990,1990,-,All sexes,30,Cancer deaths,Rate,202.9
+VSD56C02,"Death rate per 100,000 persons",1990,1990,-,All sexes,-,All causes of death,Rate,894.8
+VSD56C02,"Death rate per 100,000 persons",1991,1991,-,All sexes,10,Tuberculosis deaths,Rate,1.8
+VSD56C02,"Death rate per 100,000 persons",1991,1991,-,All sexes,20,Heart disease deaths,Rate,281.6
+VSD56C02,"Death rate per 100,000 persons",1991,1991,-,All sexes,30,Cancer deaths,Rate,206.1
+VSD56C02,"Death rate per 100,000 persons",1991,1991,-,All sexes,-,All causes of death,Rate,887.9
+VSD56C02,"Death rate per 100,000 persons",1992,1992,-,All sexes,10,Tuberculosis deaths,Rate,1.6
+VSD56C02,"Death rate per 100,000 persons",1992,1992,-,All sexes,20,Heart disease deaths,Rate,274
+VSD56C02,"Death rate per 100,000 persons",1992,1992,-,All sexes,30,Cancer deaths,Rate,212.1
+VSD56C02,"Death rate per 100,000 persons",1992,1992,-,All sexes,-,All causes of death,Rate,870.2
+VSD56C02,"Death rate per 100,000 persons",1993,1993,-,All sexes,10,Tuberculosis deaths,Rate,2.1
+VSD56C02,"Death rate per 100,000 persons",1993,1993,-,All sexes,20,Heart disease deaths,Rate,283.3
+VSD56C02,"Death rate per 100,000 persons",1993,1993,-,All sexes,30,Cancer deaths,Rate,212.3
+VSD56C02,"Death rate per 100,000 persons",1993,1993,-,All sexes,-,All causes of death,Rate,899.5
+VSD56C02,"Death rate per 100,000 persons",1994,1994,-,All sexes,10,Tuberculosis deaths,Rate,1.5
+VSD56C02,"Death rate per 100,000 persons",1994,1994,-,All sexes,20,Heart disease deaths,Rate,276.6
+VSD56C02,"Death rate per 100,000 persons",1994,1994,-,All sexes,30,Cancer deaths,Rate,206.7
+VSD56C02,"Death rate per 100,000 persons",1994,1994,-,All sexes,-,All causes of death,Rate,863
+VSD56C02,"Death rate per 100,000 persons",1995,1995,-,All sexes,10,Tuberculosis deaths,Rate,1.2
+VSD56C02,"Death rate per 100,000 persons",1995,1995,-,All sexes,20,Heart disease deaths,Rate,282.7
+VSD56C02,"Death rate per 100,000 persons",1995,1995,-,All sexes,30,Cancer deaths,Rate,208.8
+VSD56C02,"Death rate per 100,000 persons",1995,1995,-,All sexes,-,All causes of death,Rate,895.8
+VSD56C02,"Death rate per 100,000 persons",1996,1996,-,All sexes,10,Tuberculosis deaths,Rate,1.2
+VSD56C02,"Death rate per 100,000 persons",1996,1996,-,All sexes,20,Heart disease deaths,Rate,271.9
+VSD56C02,"Death rate per 100,000 persons",1996,1996,-,All sexes,30,Cancer deaths,Rate,203.8
+VSD56C02,"Death rate per 100,000 persons",1996,1996,-,All sexes,-,All causes of death,Rate,874.9
+VSD56C02,"Death rate per 100,000 persons",1997,1997,-,All sexes,10,Tuberculosis deaths,Rate,1.3
+VSD56C02,"Death rate per 100,000 persons",1997,1997,-,All sexes,20,Heart disease deaths,Rate,262.3
+VSD56C02,"Death rate per 100,000 persons",1997,1997,-,All sexes,30,Cancer deaths,Rate,204.3
+VSD56C02,"Death rate per 100,000 persons",1997,1997,-,All sexes,-,All causes of death,Rate,861.9
+VSD56C02,"Death rate per 100,000 persons",1998,1998,-,All sexes,10,Tuberculosis deaths,Rate,1.5
+VSD56C02,"Death rate per 100,000 persons",1998,1998,-,All sexes,20,Heart disease deaths,Rate,255.9
+VSD56C02,"Death rate per 100,000 persons",1998,1998,-,All sexes,30,Cancer deaths,Rate,202
+VSD56C02,"Death rate per 100,000 persons",1998,1998,-,All sexes,-,All causes of death,Rate,852.3
+VSD56C02,"Death rate per 100,000 persons",1999,1999,-,All sexes,10,Tuberculosis deaths,Rate,1.1
+VSD56C02,"Death rate per 100,000 persons",1999,1999,-,All sexes,20,Heart disease deaths,Rate,247.8
+VSD56C02,"Death rate per 100,000 persons",1999,1999,-,All sexes,30,Cancer deaths,Rate,201.5
+VSD56C02,"Death rate per 100,000 persons",1999,1999,-,All sexes,-,All causes of death,Rate,871.5
+VSD56C02,"Death rate per 100,000 persons",2000,2000,-,All sexes,10,Tuberculosis deaths,Rate,1.4
+VSD56C02,"Death rate per 100,000 persons",2000,2000,-,All sexes,20,Heart disease deaths,Rate,230.2
+VSD56C02,"Death rate per 100,000 persons",2000,2000,-,All sexes,30,Cancer deaths,Rate,202.3
+VSD56C02,"Death rate per 100,000 persons",2000,2000,-,All sexes,-,All causes of death,Rate,828.4
+VSD56C02,"Death rate per 100,000 persons",2001,2001,-,All sexes,10,Tuberculosis deaths,Rate,0.8
+VSD56C02,"Death rate per 100,000 persons",2001,2001,-,All sexes,20,Heart disease deaths,Rate,212.1
+VSD56C02,"Death rate per 100,000 persons",2001,2001,-,All sexes,30,Cancer deaths,Rate,198.4
+VSD56C02,"Death rate per 100,000 persons",2001,2001,-,All sexes,-,All causes of death,Rate,785.3
+VSD56C02,"Death rate per 100,000 persons",2002,2002,-,All sexes,10,Tuberculosis deaths,Rate,1
+VSD56C02,"Death rate per 100,000 persons",2002,2002,-,All sexes,20,Heart disease deaths,Rate,204.7
+VSD56C02,"Death rate per 100,000 persons",2002,2002,-,All sexes,30,Cancer deaths,Rate,191.5
+VSD56C02,"Death rate per 100,000 persons",2002,2002,-,All sexes,-,All causes of death,Rate,757.8
+VSD56C02,"Death rate per 100,000 persons",2003,2003,-,All sexes,10,Tuberculosis deaths,Rate,0.9
+VSD56C02,"Death rate per 100,000 persons",2003,2003,-,All sexes,20,Heart disease deaths,Rate,190.1
+VSD56C02,"Death rate per 100,000 persons",2003,2003,-,All sexes,30,Cancer deaths,Rate,191
+VSD56C02,"Death rate per 100,000 persons",2003,2003,-,All sexes,-,All causes of death,Rate,730.5
+VSD56C02,"Death rate per 100,000 persons",2004,2004,-,All sexes,10,Tuberculosis deaths,Rate,1
+VSD56C02,"Death rate per 100,000 persons",2004,2004,-,All sexes,20,Heart disease deaths,Rate,183.4
+VSD56C02,"Death rate per 100,000 persons",2004,2004,-,All sexes,30,Cancer deaths,Rate,193.5
+VSD56C02,"Death rate per 100,000 persons",2004,2004,-,All sexes,-,All causes of death,Rate,708.6
+VSD56C02,"Death rate per 100,000 persons",2005,2005,-,All sexes,10,Tuberculosis deaths,Rate,0.6
+VSD56C02,"Death rate per 100,000 persons",2005,2005,-,All sexes,20,Heart disease deaths,Rate,169.2
+VSD56C02,"Death rate per 100,000 persons",2005,2005,-,All sexes,30,Cancer deaths,Rate,187.5
+VSD56C02,"Death rate per 100,000 persons",2005,2005,-,All sexes,-,All causes of death,Rate,683.6
+VSD56C02,"Death rate per 100,000 persons",2006,2006,-,All sexes,10,Tuberculosis deaths,Rate,1
+VSD56C02,"Death rate per 100,000 persons",2006,2006,-,All sexes,20,Heart disease deaths,Rate,163.9
+VSD56C02,"Death rate per 100,000 persons",2006,2006,-,All sexes,30,Cancer deaths,Rate,190.6
+VSD56C02,"Death rate per 100,000 persons",2006,2006,-,All sexes,-,All causes of death,Rate,673
+VSD56C02,"Death rate per 100,000 persons",2007,2007,-,All sexes,10,Tuberculosis deaths,Rate,1.2
+VSD56C02,"Death rate per 100,000 persons",2007,2007,-,All sexes,20,Heart disease deaths,Rate,156.9
+VSD56C02,"Death rate per 100,000 persons",2007,2007,-,All sexes,30,Cancer deaths,Rate,182.1
+VSD56C02,"Death rate per 100,000 persons",2007,2007,-,All sexes,-,All causes of death,Rate,655.1
+VSD56C02,"Death rate per 100,000 persons",2008,2008,-,All sexes,10,Tuberculosis deaths,Rate,0.7
+VSD56C02,"Death rate per 100,000 persons",2008,2008,-,All sexes,20,Heart disease deaths,Rate,151.5
+VSD56C02,"Death rate per 100,000 persons",2008,2008,-,All sexes,30,Cancer deaths,Rate,183.8
+VSD56C02,"Death rate per 100,000 persons",2008,2008,-,All sexes,-,All causes of death,Rate,641.2
+VSD56C02,"Death rate per 100,000 persons",2009,2009,-,All sexes,10,Tuberculosis deaths,Rate,0.8
+VSD56C02,"Death rate per 100,000 persons",2009,2009,-,All sexes,20,Heart disease deaths,Rate,143.4
+VSD56C02,"Death rate per 100,000 persons",2009,2009,-,All sexes,30,Cancer deaths,Rate,185
+VSD56C02,"Death rate per 100,000 persons",2009,2009,-,All sexes,-,All causes of death,Rate,636.5
+VSD56C02,"Death rate per 100,000 persons",2010,2010,-,All sexes,10,Tuberculosis deaths,Rate,0.8
+VSD56C02,"Death rate per 100,000 persons",2010,2010,-,All sexes,20,Heart disease deaths,Rate,142.6
+VSD56C02,"Death rate per 100,000 persons",2010,2010,-,All sexes,30,Cancer deaths,Rate,179.4
+VSD56C02,"Death rate per 100,000 persons",2010,2010,-,All sexes,-,All causes of death,Rate,622.1
+VSD56C02,"Death rate per 100,000 persons",2011,2011,-,All sexes,10,Tuberculosis deaths,Rate,0.6
+VSD56C02,"Death rate per 100,000 persons",2011,2011,-,All sexes,20,Heart disease deaths,Rate,136.4
+VSD56C02,"Death rate per 100,000 persons",2011,2011,-,All sexes,30,Cancer deaths,Rate,190
+VSD56C02,"Death rate per 100,000 persons",2011,2011,-,All sexes,-,All causes of death,Rate,628.4
+VSD56C02,"Death rate per 100,000 persons",2012,2012,-,All sexes,10,Tuberculosis deaths,Rate,0.6
+VSD56C02,"Death rate per 100,000 persons",2012,2012,-,All sexes,20,Heart disease deaths,Rate,140.3
+VSD56C02,"Death rate per 100,000 persons",2012,2012,-,All sexes,30,Cancer deaths,Rate,187.5
+VSD56C02,"Death rate per 100,000 persons",2012,2012,-,All sexes,-,All causes of death,Rate,644.1
+VSD56C02,"Death rate per 100,000 persons",2013,2013,-,All sexes,10,Tuberculosis deaths,Rate,0.5
+VSD56C02,"Death rate per 100,000 persons",2013,2013,-,All sexes,20,Heart disease deaths,Rate,139.2
+VSD56C02,"Death rate per 100,000 persons",2013,2013,-,All sexes,30,Cancer deaths,Rate,190.1
+VSD56C02,"Death rate per 100,000 persons",2013,2013,-,All sexes,-,All causes of death,Rate,649.1
+VSD56C02,"Death rate per 100,000 persons",2014,2014,-,All sexes,10,Tuberculosis deaths,Rate,0.5
+VSD56C02,"Death rate per 100,000 persons",2014,2014,-,All sexes,20,Heart disease deaths,Rate,130.2
+VSD56C02,"Death rate per 100,000 persons",2014,2014,-,All sexes,30,Cancer deaths,Rate,195.5
+VSD56C02,"Death rate per 100,000 persons",2014,2014,-,All sexes,-,All causes of death,Rate,643.5
+VSD56C02,"Death rate per 100,000 persons",2015,2015,-,All sexes,10,Tuberculosis deaths,Rate,0.4
+VSD56C02,"Death rate per 100,000 persons",2015,2015,-,All sexes,20,Heart disease deaths,Rate,136.6
+VSD56C02,"Death rate per 100,000 persons",2015,2015,-,All sexes,30,Cancer deaths,Rate,190.8
+VSD56C02,"Death rate per 100,000 persons",2015,2015,-,All sexes,-,All causes of death,Rate,658.2
+VSD56C02,"Death rate per 100,000 persons",2016,2016,-,All sexes,10,Tuberculosis deaths,Rate,0.4
+VSD56C02,"Death rate per 100,000 persons",2016,2016,-,All sexes,20,Heart disease deaths,Rate,134.3
+VSD56C02,"Death rate per 100,000 persons",2016,2016,-,All sexes,30,Cancer deaths,Rate,194.9
+VSD56C02,"Death rate per 100,000 persons",2016,2016,-,All sexes,-,All causes of death,Rate,662.4
+VSD56C02,"Death rate per 100,000 persons",2017,2017,-,All sexes,10,Tuberculosis deaths,Rate,0.3
+VSD56C02,"Death rate per 100,000 persons",2017,2017,-,All sexes,20,Heart disease deaths,Rate,127.5
+VSD56C02,"Death rate per 100,000 persons",2017,2017,-,All sexes,30,Cancer deaths,Rate,191.3
+VSD56C02,"Death rate per 100,000 persons",2017,2017,-,All sexes,-,All causes of death,Rate,649.4
+VSD56C02,"Death rate per 100,000 persons",2018,2018,-,All sexes,10,Tuberculosis deaths,Rate,0.5
+VSD56C02,"Death rate per 100,000 persons",2018,2018,-,All sexes,20,Heart disease deaths,Rate,128.5
+VSD56C02,"Death rate per 100,000 persons",2018,2018,-,All sexes,30,Cancer deaths,Rate,190.7
+VSD56C02,"Death rate per 100,000 persons",2018,2018,-,All sexes,-,All causes of death,Rate,655.2
+VSD56C02,"Death rate per 100,000 persons",2019,2019,-,All sexes,10,Tuberculosis deaths,Rate,0.1
+VSD56C02,"Death rate per 100,000 persons",2019,2019,-,All sexes,20,Heart disease deaths,Rate,124.4
+VSD56C02,"Death rate per 100,000 persons",2019,2019,-,All sexes,30,Cancer deaths,Rate,194.2
+VSD56C02,"Death rate per 100,000 persons",2019,2019,-,All sexes,-,All causes of death,Rate,649.2
+VSD56C02,"Death rate per 100,000 persons",2020,2020,-,All sexes,10,Tuberculosis deaths,Rate,0.4
+VSD56C02,"Death rate per 100,000 persons",2020,2020,-,All sexes,20,Heart disease deaths,Rate,120.8
+VSD56C02,"Death rate per 100,000 persons",2020,2020,-,All sexes,30,Cancer deaths,Rate,192.8
+VSD56C02,"Death rate per 100,000 persons",2020,2020,-,All sexes,-,All causes of death,Rate,663.5
+VSD56C02,"Death rate per 100,000 persons",2021,2021,-,All sexes,10,Tuberculosis deaths,Rate,0.3
+VSD56C02,"Death rate per 100,000 persons",2021,2021,-,All sexes,20,Heart disease deaths,Rate,126.8
+VSD56C02,"Death rate per 100,000 persons",2021,2021,-,All sexes,30,Cancer deaths,Rate,190.8
+VSD56C02,"Death rate per 100,000 persons",2021,2021,-,All sexes,-,All causes of death,Rate,696.3
+VSD56C02,"Death rate per 100,000 persons",2022,2022,-,All sexes,10,Tuberculosis deaths,Rate,0.2
+VSD56C02,"Death rate per 100,000 persons",2022,2022,-,All sexes,20,Heart disease deaths,Rate,131.2
+VSD56C02,"Death rate per 100,000 persons",2022,2022,-,All sexes,30,Cancer deaths,Rate,195.2
+VSD56C02,"Death rate per 100,000 persons",2022,2022,-,All sexes,-,All causes of death,Rate,698.4
+VSD56C02,"Death rate per 100,000 persons",2023,2023,-,All sexes,10,Tuberculosis deaths,Rate,0.3
+VSD56C02,"Death rate per 100,000 persons",2023,2023,-,All sexes,20,Heart disease deaths,Rate,125.3
+VSD56C02,"Death rate per 100,000 persons",2023,2023,-,All sexes,30,Cancer deaths,Rate,193.5
+VSD56C02,"Death rate per 100,000 persons",2023,2023,-,All sexes,-,All causes of death,Rate,675
